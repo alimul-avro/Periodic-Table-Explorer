@@ -319,3 +319,20 @@ h1 {
     border-color: var(--secondary-color);
     box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
 } 
+/* On narrow screens, scroll the table sideways instead of the whole page */
+@media (max-width: 860px) {
+    body {
+        padding: 12px;
+        margin: 0;
+    }
+
+    .periodic-table {
+        overflow-x: auto;
+        justify-content: start;
+        padding-bottom: 8px;
+    }
+
+    .f-block-container {
+        display: block;
+    }
+}
