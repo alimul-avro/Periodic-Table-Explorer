@@ -12,6 +12,20 @@
 
 ---
 
+<!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
+## Try it live
+
+All 118 elements, filtered by category. **[Open Periodic Table Explorer](https://alimul-avro.github.io/periodic-table/)**. It is free and runs in your browser.
+
+<a href="https://alimul-avro.github.io/periodic-table/"><img src="https://alimul-avro.github.io/home/img/tool-periodic-table.webp" width="560" alt="Periodic Table Explorer" /></a>
+
+### How to use it
+
+1. Choose a category to filter the table.
+2. Select an element to see its details.
+3. Switch the language at the top of the page.
+<!-- tour:end -->
+
 ## Features
 
 - Interactive periodic table layout with element lookup and property inspection.
